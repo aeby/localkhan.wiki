@@ -1,1 +1,1 @@
-Welcome to the localkhan wiki!
+[F.A.Q.](https://github.com/aeby/localkhan/wiki/F.A.Q)
